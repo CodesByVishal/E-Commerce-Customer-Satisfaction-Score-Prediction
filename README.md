@@ -1,11 +1,4 @@
 ﻿# E-Commerce Customer Satisfaction Score Prediction (Shopzilla)
-
-**Author:** Vishal Kumar Singh
-**Institution:** AlmaBetter — M.Sc. Data Science
-**Year:** 2026
-**Contribution:** Individual
-**GitHub:** https://github.com/CodesByVishal/E-Commerce-Customer-Satisfaction-Score-Prediction
-
 ---
 
 ## Project Overview
